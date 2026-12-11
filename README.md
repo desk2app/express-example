@@ -41,7 +41,7 @@ curl -X POST localhost:3000/quotes/Q-2041/send
 - The API key is a server secret. Never put it in frontend code or commit it.
 - `userId` is your own user id. Use the same id for the pairing link and for notifications.
 - `deepLink` must be a path on your verified domain.
-- Set the webhook URL with the `configure_webhooks` tool of the [local MCP server](https://desk2app.com/docs/mcp). Without a webhook, read the decision with `GET /v1/approvals/<id>`.
+- Set the webhook URL in your [dashboard](https://desk2app.digeo.nl/dashboard) under **Approval webhook** and store the secret as `DESK2APP_WEBHOOK_SECRET`. Without a webhook, read the decision with `GET /v1/approvals/<id>`.
 
 ## Links
 
